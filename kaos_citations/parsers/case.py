@@ -977,9 +977,8 @@ def extract_case_citations(
             elif role == "judge":
                 if not judges and j:
                     judges = j
-            elif role == "explanatory":
-                if explanatory is None:
-                    explanatory = inner
+            elif role == "explanatory" and explanatory is None:
+                explanatory = inner
 
         if year is None:
             # Fallback: look for ``(YYYY)`` close after page.
@@ -1171,9 +1170,8 @@ def extract_journal_citations(
                 y, _, _, _ = _parse_parenthetical(inner)
                 if year is None:
                     year = y
-            elif role == "explanatory":
-                if explanatory is None:
-                    explanatory = inner
+            elif role == "explanatory" and explanatory is None:
+                explanatory = inner
             # weight / judge parens don't apply to journals; ignored.
         if year is None:
             year = _find_year_after(text, after_pin)

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Dependencies
+
+- Lockfile security refresh: certifi 2026.11.20, mcp 1.30.0, pyjwt 2.15.1.
+
 ## [0.1.8] — 2026-11-13
 
 ### Fixed
