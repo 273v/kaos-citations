@@ -16,6 +16,7 @@ from __future__ import annotations
 from typing import Any, ClassVar
 
 from kaos_core import KaosContext, KaosResource, KaosRuntime, ResourceMetadata
+from kaos_core.base.resource import CacheScope
 from kaos_core.types.enums import ResourceType
 
 from kaos_citations._version import __version__ as _MODULE_VERSION
@@ -213,7 +214,7 @@ class CitationKindsResource(KaosResource):
     context-independent.
     """
 
-    cache_scope: ClassVar[str] = "global"
+    cache_scope: ClassVar[CacheScope] = "global"
 
     @property
     def metadata(self) -> ResourceMetadata:

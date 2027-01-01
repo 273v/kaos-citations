@@ -91,7 +91,7 @@ dev = [
   "pytest-asyncio>=0.26.0",
   "pytest-cov>=6.0.0",
   "ruff>=0.11.0",
-  "ty>=0.0.1a17",
+  "ty>=1.5.0,<2",
 ]
 
 [project.scripts]
@@ -142,6 +142,8 @@ markers = [
   "unit: unit tests (no external services)",
   "integration: integration tests (may touch network)",
   "live: live tests against real APIs (require API keys)",
+  "network: requires outbound network access (skipped by the default gate)",
+  "slow: long-running tests (skipped by the default gate)",
 ]
 addopts = ["--strict-markers"]
 
